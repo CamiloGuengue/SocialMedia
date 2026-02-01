@@ -1,0 +1,31 @@
+:root {
+    --azul-pastel: #AED9E0;
+    --azul-principal: #4A90E2;
+}
+
+body {
+    background-color: #f8f9fa;
+}
+
+.navbar {
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.task-card {
+    transition: all 0.3s;
+    border: none;
+    border-radius: 15px;
+}
+
+.task-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.task-done {
+    opacity: 0.7;
+}
+
+.task-done .card-title {
+    text-decoration: line-through;
+}
